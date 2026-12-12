@@ -45,13 +45,6 @@ A Malawi-focused learning platform connecting instructors and learners through a
 
 `React` `Node.js` `Express` `MySQL`
 
-### ⚡ HMS — Home Energy Monitoring System
-
-An energy monitoring system combining embedded electronics, LoRa wireless communication and data visualization.
-
-`Arduino` `LoRa` `Sensors` `InfluxDB` `React`
-
----
 
 ## `04` // GITHUB ANALYTICS
 
@@ -67,11 +60,5 @@ An energy monitoring system combining embedded electronics, LoRa wireless commun
 
 ![Contribution Snake](https://raw.githubusercontent.com/blessings32/blessings32/output/github-contribution-grid-snake-dark.svg)
 ![Contribution Activity](https://gitshine.com/graph?username=blessings32&bg_color=0D1117&color=C9D1D9&line=00F7FF&point=00FF9C&area=true&hide_border=true)
-
----
-
-## `06` // ACHIEVEMENTS
-
-![GitHub Achievements](https://gitshine.com/trophy?username=blessings32&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=10)
 
 ---
